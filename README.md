@@ -1,0 +1,4 @@
+- Lizbeth Santibañez Cruz
+- 10B IDGS
+- Camara con ubicacion, toma la foto y abre un modal con la latitud y longitud del lugar de la foto, y ciera la camra al tomarla
+- https://lizsan7.github.io/examen_camara_geo/
